@@ -3,7 +3,7 @@ const foxHead = document.getElementById('fox-head');
 const foxFace = document.getElementById('fox-face');
 const irisGroup = document.getElementById('iris-group');
 
-document.addEventListener('mousemove', (event) => {
+document.addEventListener('pointermove', (event) => {
   const rect = foxContainer.getBoundingClientRect();
   const foxCenterX = rect.left + rect.width / 2;
   const foxCenterY = rect.top + rect.height / 2;
